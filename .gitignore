@@ -1,5 +1,6 @@
 # Dependencies and builds
 node_modules/
+package-lock.json
 dist/
 coverage/
 *.tsbuildinfo
