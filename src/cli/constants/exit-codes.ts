@@ -1,0 +1,2 @@
+export const BLOCKED_RUN_EXIT_CODE = 75;
+export const SUPERVISOR_EXHAUSTED_EXIT_CODE = 75;

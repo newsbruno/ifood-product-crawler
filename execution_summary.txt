@@ -1,0 +1,11 @@
+Total de URLs na entrada: 999
+URLs tentadas/processadas: 80
+Produtos extraídos com sucesso: 50
+Produtos indisponíveis: 12
+Páginas bloqueadas pelo anti-bot: 18
+Erros de processamento: 0
+URLs ainda pendentes: 919
+Taxa de sucesso entre as processadas: 62,5%
+Taxa de extração sobre toda a entrada: 5,0%
+Tempo total de execução: 822 minutos
+Status da execução: parcial (interrompida)

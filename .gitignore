@@ -1,0 +1,58 @@
+# Dependencies and builds
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local environment
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# Agent metadata
+.agents/
+.codex/
+AGENTS.md
+**/AGENTS.md
+
+# Study and reference documents
+*.pdf
+MAPA_MENTAL.png
+
+# Supplied test data (original exam input)
+*.xlsx
+*.xls
+~$*
+
+# Development/study notes and documentation
+docs/
+
+# Runtime data
+/data/
+/evidence/
+/traces/
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.log
+
+# Test and browser artifacts
+/test-results/
+/playwright-report/
+/screenshots/
+/.vitest/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# AWS deploy artifacts
+*.pem
+aws-results/

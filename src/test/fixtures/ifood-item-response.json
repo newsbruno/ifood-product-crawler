@@ -1,0 +1,25 @@
+{
+  "code": "00",
+  "data": {
+    "menu": [
+      {
+        "code": "",
+        "name": "",
+        "itens": [
+          {
+            "id": "04264723-a92c-4066-999b-cf7e5b219e92",
+            "code": "04264723-a92c-4066-999b-cf7e5b219e92",
+            "description": "Pastilha Adesiva Sanitária Pinho Harpic 5un Embalagem Econômica",
+            "details": "",
+            "logoUrl": "820af392-002c-47b1-bfae-d7ef31743c7f/202512201302_ao0vfapehgj.jpeg",
+            "needChoices": false,
+            "unitPrice": 17.12,
+            "promotionalPrice": 14.55,
+            "availability": "AVAILABLE",
+            "enabled": true
+          }
+        ]
+      }
+    ]
+  }
+}

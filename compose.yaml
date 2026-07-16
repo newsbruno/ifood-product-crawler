@@ -1,0 +1,40 @@
+services:
+  crawler:
+    build:
+      context: .
+      target: runtime
+    image: ifood-product-crawler:local
+    init: true
+    environment:
+      CRAWLER_OUTPUT_DIRECTORY: /app/data/output
+      CRAWLER_LOG_PATH: /app/evidence/execution.log
+      CRAWLER_EVIDENCE_DIRECTORY: /app/evidence/errors
+      CRAWLER_DATABASE_PATH: /app/data/crawler.sqlite
+      CRAWLER_BROWSER: firefox
+      CRAWLER_HEADLESS: "true"
+      CRAWLER_CONCURRENCY: "1"
+      CRAWLER_MAX_STARTS: "1"
+      CRAWLER_INTERVAL_MS: "4000"
+      CRAWLER_STALE_AFTER_MS: "300000"
+      CRAWLER_NAVIGATION_TIMEOUT_MS: "15000"
+      CRAWLER_RESPONSE_TIMEOUT_MS: "8000"
+      CRAWLER_MAX_ATTEMPTS: "2"
+      BLOCK_STRATEGY: "pause"
+      BLOCK_COOLDOWN_HOURS: "1"
+      BLOCK_MAX_CYCLES: "12"
+      RUN_BUDGET_HOURS: "20"
+    volumes:
+      - type: bind
+        source: ./input
+        target: /app/input
+        read_only: true
+      - type: bind
+        source: ./data
+        target: /app/data
+      - type: bind
+        source: ./evidence
+        target: /app/evidence
+    command:
+      - dist/cli/crawl-supervised.js
+      - /app/input/input.xlsx
+    stop_grace_period: 30s
