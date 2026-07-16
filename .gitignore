@@ -56,5 +56,3 @@ docs/
 # AWS deploy artifacts
 *.pem
 aws-results/
-
-package-lock.json
